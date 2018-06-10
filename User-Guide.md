@@ -83,7 +83,7 @@ _This .gif shows a two column section with content and a button in the first col
 A Section Content is simply a WYSIWYG editor, but with added benefit of choosing Paragraph Columns from a select menu. **Paragraph Columns** split a paragraph into multi columns like a newspaper. Text will automatically fill the columns, like so:
 ![Paragraph Columns](https://www.dropbox.com/s/sxsh3308nqkz50v/paragraph-columns.png?dl=1)  
 
-###### **Button**  
+###### **Column Button**  
 Buttons are a global component, used in many different Component Blocks and available in Columns. See [Button](#button) information in the [Extras](#extras) section.
 
 ###### **Google Map**
@@ -125,7 +125,8 @@ Content Banners display a block of content with an optional button that sits on 
 ![content banner](https://www.dropbox.com/s/qw84qd2isuvwhvx/content-banner.png?dl=1)
 > an example of a Content Banner in this theme
 
-
+###### **Component Button**  
+Buttons are a global component, used in many different Component Blocks and available in Columns. See [Button](#button) information in the [Extras](#extras) section.
 
 ----
 
