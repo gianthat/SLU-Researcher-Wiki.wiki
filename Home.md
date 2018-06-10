@@ -10,7 +10,7 @@ TODO: Ask UPBrand if they want to write anything for a Wiki intro.
 * [Sections](User-Guide#sections)
   * [Section with Columns](User-Guide#section-with-columns)
   * [Component Block](User-Guide#component-block)
-* Extras
+* [Extras](User-Guide#extras)
   * [Custom Classes](User-Guide#custom-classes)
   * [Button](User-Guide#button)
 
