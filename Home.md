@@ -1,7 +1,10 @@
 # SLU Researcher WordPress Multisite User Guide
+Helpful lead-in copy about this guide.
+TODO: Ask UPBrand if they want to write anything for a Wiki intro.
 
-## TOC:
+#### TOC:
 
+## [User Guide](User-Guide)
 * [Theme Settings](User-Guide#theme-general-settings)
 * [Page Headers and Jumbotrons](User-Guide#page-options)
 * [Sections](User-Guide#sections)
@@ -9,3 +12,6 @@
   * [Component Block](User-Guide#component-block)
 * Extras
   * [Custom Classes](User-Guide#custom-classes)
+
+## Support
+TODO: Enter how users should get support if needed
