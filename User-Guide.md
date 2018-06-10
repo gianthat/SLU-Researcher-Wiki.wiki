@@ -1,7 +1,7 @@
 # SLU Researcher WordPress Multisite User Guide
 
 ## Theme General Settings
-In the Theme Settings page you will find global theme controls that display a logo, choose the color scheme of the them as well as the typeface. The Google map and social network links are controlled here as well.  
+In the Theme Settings page, you will find global theme controls that display a logo, choose the color scheme of the theme as well as the typeface. The Google map and social network links are controlled here as well.  
 
 * **Logo**: Upload or choose a logo file from the Media Library to display your brand in the header and footer of the site
 * **Typeface**: Choose from a predefined list of fonts 
@@ -13,9 +13,13 @@ In the Theme Settings page you will find global theme controls that display a lo
 * **Address**: Entering your address will generate a Google map which is used in various places throughout the theme
 
 ## Custom Page Sections
-There are two main options for building out a custom page layout.
+There are two main options for creating a page with layouts: 
+
 * [Page Options](#page-options)
 * [Sections](#sections)
+
+Page Options contains two header types.  
+Sections are where the page content is created.
 
 ### Page Options
 Within Page Options are two types of page headers. First is what's known as a Jumbotron...
@@ -35,7 +39,7 @@ This reveals the **Header Jumbotron** repeater, which if more than one jumbotron
 ![Jumbotron Header](https://www.dropbox.com/s/9p4ns66yx2v40z9/Header_Jumbotron.gif?dl=1)
 
 #### Page Header
-The Page Header is found as an option for every page. This is a more traditional page header which outputs the page title in an `h1` tag for a proper semantic heading. The additional options let you set the container width, have a background color or image, control alignment, and to override the default WordPress page title with unique copy.
+The Page Header is found as an option for every page. This is a more traditional page header which outputs the page title in an `h1` tag for a proper semantic heading. The additional options let you set the container width, have a background color or image, control alignment, and to override the default WordPress page title with the unique copy.
 
 * **Page Header Width**: Choose to wrap the Page Header in the page container or to make it full-width of the browser window.
 * **Page Header Theme**: Sets the text to either a dark grey or white.
@@ -48,19 +52,61 @@ The Page Header is found as an option for every page. This is a more traditional
 
 ### Sections
 Multiple sections can be added to create the layout of a page after the Page Options.  
-Options are to create a section with a row of columns, or to create a section with components of different types.
+Click the _Add Section_ button to get started.
+![Add Section](https://www.dropbox.com/s/8dgpsta9swpo5aj/Sections-add-section.png?dl=1)
+Choose from Section with Columns or Component Block.  
 
-## 
+Options are to create a section with a row of columns or to create a section with components of different types.  
+When a section is added the following options can be set:
 
-## Theme development
+* **Section Width**: Determine if Section is Full-width or wrapped in the Container width.
+* **Section Background Color** & **Section Background Image**: Set the background color and/or add a background image by uploading an image or choosing from the Media Library
+* **Custom Class**: See [Custom Classes](#custom-classes) below for more information on its use
 
-* Run `yarn` from the theme directory to install dependencies
-* Update `resources/assets/config.json` settings:
-  * `devUrl` should reflect your local development hostname
-  * `publicPath` should reflect your WordPress folder structure (`/wp-content/themes/sage` for non-[Bedrock](https://roots.io/bedrock/) installs)
+#### **SECTION WITH COLUMNS**
 
-### Build commands
+#### Section Columns
+In a grid layout, content must be placed within columns. **Column Width** indicates the number of columns you’d like to use out of the possible 12 per row. So, if you want three equal-width columns across, you can create three columns and use `4` as the width for each.  
 
-* `yarn run start` — Compile assets when file changes are made, start Browsersync session
-* `yarn run build` — Compile and optimize the files in your assets directory
-* `yarn run build:production` — Compile assets for production
+A column can contain several pieces of content
+
+* Click the _Add Column_ button to add a column to the section.
+* **Column Width**: Choose a column width by using the range slider 
+* Click the _Add Content Type_ button to start creating your layout
+
+![Create Columns](https://www.dropbox.com/s/4aa4fzpjombi96b/Section_Columns.gif?dl=1)
+_This .gif shows a two column section with content and a button in the first column and an image in the second_
+
+##### **CONTENT TYPES**
+
+###### **Section Content**  
+A Section Content is simply a WYSIWYG editor, but with added benefit of choosing Paragraph Columns from a select menu. **Paragraph Columns** split a paragraph into multi columns like a newspaper. Text will automatically fill the columns, like so:
+![Paragraph Columns](https://www.dropbox.com/s/sxsh3308nqkz50v/paragraph-columns.png?dl=1)  
+
+###### **Button**  
+A button, or multiple, can be added to a single column. Enter the text for the button in **Button Text**, then choose a size, small to large. **Button Color** has several colors, each serving its own semantic purpose, with a few extras thrown in for more control. You can choose the button to serve up a file or to simply link to a page or external link. **Button Block** will create block level buttons—those that span the full width of a parent. To position, multiple buttons side-by-side, create multiple buttons, each with `Inline` as the value. If a button is Inline, you can still shift alignment here (left, center, right) with **Button Alignment**.
+
+###### **Google Map**
+Insert a Google Map into a column. It's that easy.
+
+###### **Social Icons**
+Social Icons will pull the Social Links from [Theme Settings](#theme-general-settings) and output a list of social icons which link to the associated social network. **Social Heading** simply adds a heading above the icons.
+
+###### **Full-width Image**
+Image will fit 100% width of the column and automatically set the height accordingly. This image will be responsive.
+
+###### **Blockquote**
+A pre-styled blockquote. 
+
+#### **COMPONENT BLOCK**
+
+----
+
+## Extras
+
+#### Custom Classes
+A recurring field throughout most components in the theme is **Custom Class**. This field allows the developers to insert a class that can be leveraged for custom styles, layouts, etc. 
+
+
+
+
