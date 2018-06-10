@@ -1,3 +1,4 @@
+## Navigation
 * [Theme Settings](User-Guide#theme-general-settings)
 * [Page Headers and Jumbotrons](User-Guide#page-options)
 * [Sections](User-Guide#sections)
