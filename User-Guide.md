@@ -1,12 +1,5 @@
 # SLU Researcher WordPress Multisite User Guide
 
-## TOC:
-
-* [Theme Settings](#theme-general-settings)
-* [Page Headers and Jumbotrons](#page-options)
-* Page Columns
-* Page Component Blocks
-
 ## Theme General Settings
 In the Theme Settings page you will find global theme controls that display a logo, choose the color scheme of the them as well as the typeface. The Google map and social network links are controlled here as well.  
 
