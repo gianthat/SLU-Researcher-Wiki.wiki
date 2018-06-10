@@ -84,7 +84,7 @@ A Section Content is simply a WYSIWYG editor, but with added benefit of choosing
 ![Paragraph Columns](https://www.dropbox.com/s/sxsh3308nqkz50v/paragraph-columns.png?dl=1)  
 
 ###### **Button**  
-A button, or multiple, can be added to a single column. Enter the text for the button in **Button Text**, then choose a size, small to large. **Button Color** has several colors, each serving its own semantic purpose, with a few extras thrown in for more control. You can choose the button to serve up a file or to simply link to a page or external link. **Button Block** will create block level buttons—those that span the full width of a parent. To position, multiple buttons side-by-side, create multiple buttons, each with `Inline` as the value. If a button is Inline, you can still shift alignment here (left, center, right) with **Button Alignment**.
+Buttons are a global component, used in many different Component Blocks and available in Columns. See [Button](#button) information in the [Extras](#extras) section.
 
 ###### **Google Map**
 Insert a Google Map into a column. It's that easy.
@@ -98,7 +98,34 @@ Image will fit 100% width of the column and automatically set the height accordi
 ###### **Blockquote**
 A pre-styled blockquote. 
 
+---
+
 #### **COMPONENT BLOCK**
+Component Blocks are pieces of layout components that are premade and intended for certain use cases. This guide will continue to explain their use cases.
+
+* Click the _Add Block_ button to add a component block to the section.
+
+![Add Block](https://www.dropbox.com/s/2d14jdj3qkiajor/Add-block.png?dl=1)
+
+##### **CONTENT TYPES**
+
+###### **Content**
+A Content block is simply a rich WYSIWYG editor, which supports Media, Forms, plus the added benefit of choosing **Paragraph Columns** count.
+
+###### **Content Banner**
+Content Banners display a block of content with an optional button that sits on top of a background color or image.  
+
+* **Color Scheme**: This helps determine the default text color depending if the image or background is dark or light in nature.  
+ Select "Dark" if the image or background color is dark, this will set your text to be a light color.  
+ Select "Light" if the image or background color is dark, this will set your text to be a dark color.
+* **Contents Banner Image**: Background Image used for the block. Simply choose an existing image or upload an image.
+* **Contents Banner Copy**: a rich WYSIWYG editor, which supports Media, Forms
+* **Contents Banner Button**: reveals the standard Button controls. See [Button](#button) information in the [Extras](#extras) section.
+
+![content banner](https://www.dropbox.com/s/qw84qd2isuvwhvx/content-banner.png?dl=1)
+> an example of a Content Banner in this theme
+
+
 
 ----
 
@@ -106,6 +133,16 @@ A pre-styled blockquote.
 
 #### Custom Classes
 A recurring field throughout most components in the theme is **Custom Class**. This field allows the developers to insert a class that can be leveraged for custom styles, layouts, etc. 
+
+#### Button  
+A button, or multiple, can be added to a single column, or Component Block section. 
+
+* Enter the text for the button in **Button Text**
+* Choose a size, small to large
+* **Button Color** has several colors, each serving its own semantic purpose, with a few extras thrown in for more control. 
+* You can choose the button to serve up a file or to simply link to a page or external link. 
+* **Button Block** will create block level buttons—those that span the full width of a parent. To position, multiple buttons side-by-side, create multiple buttons, each with `Inline` as the value. 
+* If a button is Inline, you can still shift alignment here (left, center, right) with **Button Alignment**.
 
 
 
