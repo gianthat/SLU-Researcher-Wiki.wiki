@@ -12,6 +12,7 @@ TODO: Ask UPBrand if they want to write anything for a Wiki intro.
   * [Component Block](User-Guide#component-block)
 * Extras
   * [Custom Classes](User-Guide#custom-classes)
+  * [Button](User-Guide#button)
 
 ## Support
 TODO: Enter how users should get support if needed

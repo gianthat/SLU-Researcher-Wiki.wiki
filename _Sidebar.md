@@ -7,3 +7,4 @@
   * [Component Block](User-Guide#component-block)
 * Extras
   * [Custom Classes](User-Guide#custom-classes)
+  * [Button](User-Guide#button)
