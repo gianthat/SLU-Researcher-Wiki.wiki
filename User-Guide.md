@@ -28,15 +28,9 @@ Within Page Options are two types of page headers. First is what's known as a Ju
 A jumbotron which is a large image-based banner with or without text and a call to action button, and can be either full-width of the page or wrap within the page's container. To enable a Jumbotron in the header, toggle the *Use Header Jumbotron* button to *Yes*. The placement of the jumbotron will appear between the Header/Navigation and the Page Title Header and Page Content.  
 This reveals the **Header Jumbotron** repeater, which if more than one jumbotron are added it will create a carousel of the jumbotrons. 
 
-* **Header Jumbotron Width**: Sets the width to be full-width or in the container (`Wrap or Full-width`)
-* Add an image for the background by selecting or uploading a file under **Background Image**
-* **Jumbotron Copy or Button**: If your jumbotron should have copy or a button, choose *Yes* under this toggle.
-* Set your color scheme and align the text vertically and horizontally relevant to the background image with the alignment options. 
-* The text editor content can be edited with rich text, including semantic headings, lists, hyperlinks, etc.
-* If your jumbotron should have a button as a call to action, choose *Yes* under the **Jumbotron Button** toggle
-* Complete the button details, including text, color, style, path, etc.
+The Jumbotron is found in multiple places within the Header and Sections. As such further instructions are found in the [Jumbotron](#jumbotron) section of the [Extras](#extras) section of this document.
 
-![Jumbotron Header](https://www.dropbox.com/s/9p4ns66yx2v40z9/Header_Jumbotron.gif?dl=1)
+
 
 #### Page Header
 The Page Header is found as an option for every page. This is a more traditional page header which outputs the page title in an `h1` tag for a proper semantic heading. The additional options let you set the container width, have a background color or image, control alignment, and to override the default WordPress page title with the unique copy.
@@ -128,9 +122,40 @@ Content Banners display a block of content with an optional button that sits on 
 ###### **Component Button**  
 Buttons are a global component, used in many different Component Blocks and available in Columns. See [Button](#button) information in the [Extras](#extras) section.
 
+##### **Feature Buckets**  
+Feature Buckets consist of a section of similarly styled columns used to group common content or content of equal importance on the page. A row of Feature Buckets may consist of between two(2) and four(4) buckets.  
+A section will create two buckets by default. Click _Add Bucket_ button to add up to two additional buckets.
+
+* **Bucket Top**: Choose whether this Feature Bucket lead with an image or heading
+* **Feature Bucket Text Alignment**: Left, Center, or Right text alignment for the bucket.
+* **Feature Bucket Heading**: Copy to be used as the heading for the bucket.
+* **Feature Bucket Image**: Image to be used for the bucket
+* **Feature Bucket Copy**: This is a rich text editor. You may input text, media, forms, and shortcodes
+* **Feature Bucket Link**: Should this Feature Bucket link to another destination when the title, image, or call to action button are clicked? Choosing _Yes_ will enable additional options 
+  * **Bucket Destination**: Whether the feature bucket should open a link or a file
+  * **Bucket Path** or **Bucket File**: Choose the link or file
+* **Feature Bucket Button**: Enable a button to link to the File or Path above
+  * See [Button](#button) for more info
+
+![feature-buckets](https://www.dropbox.com/s/mklwrjbubdnfe8r/feature-buckets.png?dl=1)
+
+##### **Jumbotron**
+See [Jumbotron](#jumbotron) doc below for more information
+
+###### **Blockquote**
+A pre-styled blockquote. 
+
+##### **Horizontal Rule**
+This drops in a simple `<hr>` tag. Choose whether it wraps or is full-width.
+
 ----
 
 ## Extras
+
+#### Color Scheme
+
+* Select "Dark" if the image or background color is dark, this will set your text to be a _light_ color.
+* Select "Light" if the image or background color is dark, this will set your text to be a _dark_ color.
 
 #### Custom Classes
 A recurring field throughout most components in the theme is **Custom Class**. This field allows the developers to insert a class that can be leveraged for custom styles, layouts, etc. 
@@ -145,6 +170,17 @@ A button, or multiple, can be added to a single column, or Component Block secti
 * **Button Block** will create block level buttons—those that span the full width of a parent. To position, multiple buttons side-by-side, create multiple buttons, each with `Inline` as the value. 
 * If a button is Inline, you can still shift alignment here (left, center, right) with **Button Alignment**.
 
+#### Jumbotron
 
+* **Jumbotron Width**: Sets the width to be full-width or in the container (`Wrap or Full-width`)
+* **Jumbotron Contents**: Contains the options to create multiple slides in the carousel of a Jumbotron
+  * Add an image for the background by selecting or uploading a file under **Background Image**
+  * **Copy or Button**: If your jumbotron should have copy or a button, choose *Yes* under this toggle.
+  * Set your color scheme and align the text vertically and horizontally relevant to the background image with the alignment options. 
+  * The text editor content can be edited with rich text, including semantic headings, lists, hyperlinks, etc.
+  * If your jumbotron should have a button as a call to action, choose *Yes* under the **Jumbotron Button** toggle
+  * Complete the button details, including text, color, style, path, etc.
+
+![Jumbotron Header](https://www.dropbox.com/s/9p4ns66yx2v40z9/Header_Jumbotron.gif?dl=1)
 
 
