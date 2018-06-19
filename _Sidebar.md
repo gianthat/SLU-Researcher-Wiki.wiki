@@ -6,5 +6,7 @@
   * [Section with Columns](User-Guide#section-with-columns)
   * [Component Block](User-Guide#component-block)
 * [Extras](User-Guide#extras)
+  * [Color Scheme](User-Guide#color-scheme)
   * [Custom Classes](User-Guide#custom-classes)
   * [Button](User-Guide#button)
+  * [Jumbotron](User-Guide#jumbotron-1)
