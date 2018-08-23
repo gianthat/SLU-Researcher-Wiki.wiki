@@ -47,7 +47,7 @@ The Page Header is found as an option for every page. This is a more traditional
 ### Sections
 Multiple sections can be added to create the layout of a page after the Page Options.  
 Click the _Add Section_ button to get started.
-![Add Section](https://www.dropbox.com/s/8dgpsta9swpo5aj/Sections-add-section.png?dl=1)
+![Add Section](images/Sections-add-section.png)
 Choose from Section with Columns or Component Block.  
 
 Options are to create a section with a row of columns or to create a section with components of different types.  
@@ -68,14 +68,14 @@ A column can contain several pieces of content
 * **Column Width**: Choose a column width by using the range slider 
 * Click the _Add Content Type_ button to start creating your layout
 
-![Create Columns](https://www.dropbox.com/s/4aa4fzpjombi96b/Section_Columns.gif?dl=1)
+![Create Columns](images/Section_Columns.gif)
 _This .gif shows a two column section with content and a button in the first column and an image in the second_
 
 ##### **CONTENT TYPES**
 
 ###### **Section Content**  
 A Section Content is simply a WYSIWYG editor, but with added benefit of choosing Paragraph Columns from a select menu. **Paragraph Columns** split a paragraph into multi columns like a newspaper. Text will automatically fill the columns, like so:
-![Paragraph Columns](https://www.dropbox.com/s/sxsh3308nqkz50v/paragraph-columns.png?dl=1)  
+![Paragraph Columns](images/paragraph-columns.png)  
 
 ###### **Column Button**  
 Buttons are a global component, used in many different Component Blocks and available in Columns. See [Button](#button) information in the [Extras](#extras) section.
@@ -99,7 +99,7 @@ Component Blocks are pieces of layout components that are premade and intended f
 
 * Click the _Add Block_ button to add a component block to the section.
 
-![Add Block](https://www.dropbox.com/s/2d14jdj3qkiajor/Add-block.png?dl=1)
+![Add Block](images/Add-block.png)
 
 ##### **CONTENT TYPES**
 
@@ -116,7 +116,7 @@ Content Banners display a block of content with an optional button that sits on 
 * **Contents Banner Copy**: a rich WYSIWYG editor, which supports Media, Forms
 * **Contents Banner Button**: reveals the standard Button controls. See [Button](#button) information in the [Extras](#extras) section.
 
-![content banner](https://www.dropbox.com/s/qw84qd2isuvwhvx/content-banner.png?dl=1)
+![content banner](images/content-banner.png)
 > an example of a Content Banner in this theme
 
 ###### **Component Button**  
@@ -137,7 +137,7 @@ A section will create two buckets by default. Click _Add Bucket_ button to add u
 * **Feature Bucket Button**: Enable a button to link to the File or Path above
   * See [Button](#button) for more info
 
-![feature-buckets](https://www.dropbox.com/s/mklwrjbubdnfe8r/feature-buckets.png?dl=1)
+![feature-buckets](images/feature-buckets.png)
 
 ##### **Jumbotron**
 See [Jumbotron](#jumbotron) doc below for more information
@@ -181,8 +181,8 @@ A button, or multiple, can be added to a single column, or Component Block secti
   * If your jumbotron should have a button as a call to action, choose *Yes* under the **Jumbotron Button** toggle
   * Complete the button details, including text, color, style, path, etc.
 
-![Jumbotron Header](https://www.dropbox.com/s/9p4ns66yx2v40z9/Header_Jumbotron.gif?dl=1)
+![Jumbotron Header](images/Header_Jumbotron.gif)
 
-![Jumbotrons](https://www.dropbox.com/s/qka76imdd67makd/jumbotrons.png?dl=1)
+![Jumbotrons](images/jumbotrons.png)
 
 
