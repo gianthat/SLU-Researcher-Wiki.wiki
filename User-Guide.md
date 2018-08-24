@@ -165,7 +165,6 @@ A button, or multiple, can be added to a single column, or Component Block secti
 
 * Enter the text for the button in **Button Text**
 * Choose a size, small to large
-* **Button Color** has several colors, each serving its own semantic purpose, with a few extras thrown in for more control. 
 * You can choose the button to serve up a file or to simply link to a page or external link. 
 * **Button Block** will create block level buttons—those that span the full width of a parent. To position, multiple buttons side-by-side, create multiple buttons, each with `Inline` as the value. 
 * If a button is Inline, you can still shift alignment here (left, center, right) with **Button Alignment**.
