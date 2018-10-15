@@ -17,4 +17,4 @@ TODO: Ask UPBrand if they want to write anything for a Wiki intro.
   * [Jumbotron](User-Guide#jumbotron-1)
 
 ## Support
-TODO: Enter how users should get support if needed
+Use this nifty user guide to help throughout the creation and management of your site. When all else fails, ask for help. You can reach out to Peyton Mogley at UPBrand, at PeytonM@upbrand.com. 
